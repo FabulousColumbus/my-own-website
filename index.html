@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WELCOME!</title>
+  <style>
+    body {
+      margin: 0;
+      padding: 20px;
+      font-family: sans-serif;
+      background-color: rgb(255, 0, 0);
+    }
+    /* Wadah utama menggunakan Flexbox */
+    .container {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 20px;
+    }
+
+    /* Kolom untuk GIF di kiri & kanan */
+    .kolom-gif {
+      display: flex;
+      flex-direction: column; /* Menyusun GIF ke bawah */
+      gap: 15px;              /* Jarak antar GIF */
+      width: 150px;           /* Lebar kolom GIF */
+    }
+
+    .kolom-gif img {
+      width: 100%;            /* Ukuran GIF menyesuaikan lebar kolom */
+      height: auto;
+      border-radius: 8px;
+    }
+
+    /* Konten utama di tengah */
+    .konten-tengah {
+      flex: 1;                /* Mengambil sisa ruang di tengah */
+      text-align: center;
+      padding: 20px;
+      background-color: #ff0000;
+      border-radius: 8px;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="container">
+    
+    <!-- SISI KIRI: Masukkan banyak GIF di sini -->
+    <div class="kolom-gif">
+      <img src="11111.gif" alt="GIF Kiri 1">
+      <img src="22222.gif" alt="GIF Kiri 2">
+      <img src="33333.gif" alt="GIF Kiri 3">
+      <img src="777.gif" alt="GIF Kiri 4">
+      <img src="999.gif" alt="GIF Kiri 5">
+      <img src="1111.gif" alt="GIF Kiri 6">
+       
+    </div>
+
+    <!-- BAGIAN TENGAH: Konten utama web -->
+    <div class="konten-tengah">
+      <h1>Welcome to my site</h1>
+      <p>Hello Everyone!</p>
+      <p>
+        In this site you can see who am i and what is in here. I hope you enjoy it and have a nice day!
+      </p>
+    </div>
+
+    <!-- SISI KANAN: Masukkan banyak GIF di sini -->
+    <div class="kolom-gif">
+      <img src="44444.gif" alt="GIF Kanan 1">
+      <img src="55555.gif" alt="GIF Kanan 2">
+      <img src="66666.gif" alt="GIF Kanan 3">
+      <img src="888.gif" alt="GIF Kanan 4">
+      <img src="1010.gif" alt="GIF Kanan 5">
+      <img src="1212.gif" alt="GIF Kanan 6">
+    </div>
+
+  </div>
+
+</body>
+</html>
